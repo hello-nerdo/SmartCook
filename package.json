@@ -22,7 +22,7 @@
     "validate": "npm run test && npm run build"
   },
   "dependencies": {
-    "@clerk/nextjs": "^6.12.12",
+    "@clerk/nextjs": "^6.23.3",
     "@heroicons/react": "^2.2.0",
     "better-sqlite3": "^11.9.1",
     "classnames": "^2.5.1",
